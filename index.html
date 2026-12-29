@@ -1,872 +1,239 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#0D1F3C">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>La Boule du Parc La Fontaine — Club de pétanque à Montréal</title>
-<meta name="description" content="La Boule du Parc La Fontaine, le plus ancien club de pétanque en Amérique du Nord depuis 1956. Tournois, ligue d'été et activités au cœur de Montréal.">
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<meta name="description" content="La Boule du Parc La Fontaine, le plus ancien club de pétanque en Amérique du Nord depuis 1956. Tournois, International de Montréal, carte de membre et location de boules au cœur de Montréal.">
+<link rel="canonical" href="https://www.petanquemontreal.com/">
+<meta name="theme-color" content="#0D1F3C"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_CA"><meta property="og:url" content="https://www.petanquemontreal.com/"><meta property="og:title" content="La Boule du Parc La Fontaine"><meta property="og:description" content="La Boule du Parc La Fontaine, le plus ancien club de pétanque en Amérique du Nord depuis 1956. Tournois, International de Montréal, carte de membre et location de boules au cœur de Montréal."><meta property="og:image" content="https://www.petanquemontreal.com/img/ph-large.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Section International — mise en page responsive */
-.intl-wrap{max-width:1100px;margin:0 auto;padding:3rem;}
-.intl-panel{background:var(--marine);border-radius:16px;padding:2rem 2.5rem;}
-.intl-grid{display:grid;grid-template-columns:120px 1fr;gap:2rem;align-items:start;}
-.intl-statrow{display:flex;gap:2rem;align-items:center;margin-bottom:1rem;flex-wrap:wrap;}
-.intl-video{display:block;width:320px;flex-shrink:0;margin-left:auto;border-radius:10px;overflow:hidden;position:relative;text-decoration:none;}
-.intl-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.5rem;}
-@media (max-width:720px){
-  .intl-wrap{padding:1.25rem;}
-  .intl-panel{padding:1.5rem 1.25rem;}
-  .intl-grid{grid-template-columns:1fr;gap:1.25rem;}
-  .intl-grid > img{max-width:170px;}
-  .intl-statrow{gap:1.25rem;justify-content:center;}
-  .intl-video{width:100%;margin-left:0;}
-  .intl-results{grid-template-columns:1fr;}
-}
+/* Marine et blanc du club. Un seul thème, voulu. Deux formes : le cercle de la boule et l'inclinaison des stries. */
+:root{color-scheme:light;--marine:#0D1F3C;--nuit:#081529;--roi:#1B3F7E;--bleu:#2C5FBA;--ciel:#A9C4EA;--brume:#F1F4F9;--trait:#DCE3ED;--doux:#4C5A72;--t:Anton,Impact,"Arial Narrow",sans-serif;--g:max(4.5vw,18px);--m:max(var(--g),calc((100vw - 1280px)/2));--r:clamp(22px,2.6vw,36px)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:110px}
+body{margin:0;background:var(--marine);color:var(--marine);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,video,canvas{display:block;max-width:100%}a{color:inherit}
+h1,h2,.gros{font-family:var(--t);font-weight:400;text-transform:uppercase;line-height:1.08;text-wrap:balance}h1{font-size:clamp(50px,7vw,108px)}h2{font-size:clamp(38px,4.8vw,70px)}h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.b{padding:clamp(56px,7vw,108px) var(--m)}.nuit{color:#fff}.chapo{max-width:52ch;margin-top:16px;color:var(--doux);font-size:18px}.nuit .chapo,.page .chapo,.hero .chapo{color:var(--ciel)}
+/* Les pages sont des feuilles blanches arrondies posées sur le marine */
+.feuille{background:#fff;border-radius:clamp(30px,4.4vw,64px);position:relative}
+.biais{transform:skewX(-7deg);border-radius:var(--r);overflow:hidden;position:relative;background:var(--nuit)}.biais>img{position:absolute;inset:0 -14%;width:128%;max-width:none;height:100%;object-fit:cover;transform:skewX(7deg)}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:6px 7px 6px 24px;border-radius:99px;background:var(--marine);color:#fff;font-weight:600;text-decoration:none;transition:background .25s}.btn::after{content:"→";display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ffffff24;transition:transform .25s}.btn:hover{background:var(--bleu)}.btn:hover::after{transform:translateX(3px) rotate(-45deg)}
+.btn.clair{background:#fff;color:var(--marine)}.btn.clair::after{background:var(--marine);color:#fff}.btn.clair:hover{background:var(--ciel)}.tele{border:0;font:600 16px Inter,sans-serif;cursor:pointer;margin-top:24px;text-align:left}.tele::after{content:"↓";flex:none}.tele:hover::after{transform:translateY(3px)!important}.hero .btn.verre{background:#0D1F3C99}.btn.verre{background:#ffffff1a;box-shadow:inset 0 0 0 1px #ffffff40}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 32px;margin-bottom:40px}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:3px}.hero :focus-visible,.nuit :focus-visible,footer :focus-visible{outline-color:#fff}[hidden]{display:none!important}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.monte{animation:monte linear both;animation-timeline:view();animation-range:entry 0% entry 70%}@keyframes monte{from{translate:0 70px}}}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.entete{position:relative;z-index:3}.reseaux{display:flex;justify-content:flex-end;gap:2px;flex:none}.rs a,.reseaux a{width:40px;height:40px;min-height:0;display:grid;place-items:center;border-radius:50%;color:#fff;transition:background .2s}.rs a:hover,.reseaux a:hover{background:#ffffff33}.rs svg,.reseaux svg{width:21px;height:21px;filter:drop-shadow(0 1px 4px #081529a0)}.rs{display:flex;gap:4px;margin:10px 0 0 -10px}
+/* Ligne 1 : écusson, nom, réseaux. Ligne 2 : onglets, transparents sur la vidéo, qui restent en haut */
+.barre{display:contents}.entete{display:flex;align-items:center;gap:18px;padding:14px var(--m) 4px;color:#fff}
+.rond{flex:none;display:grid}.rond img{width:72px}.nomclub{margin-right:auto;font:400 clamp(27px,3.3vw,48px)/1.15 var(--t);text-transform:uppercase;white-space:nowrap;color:#fff;text-decoration:none;text-shadow:0 2px 14px #08152999}
+.entete .btn{flex:none;min-height:44px;padding:0 22px;font-size:15px;background:#ffffff26;color:#fff;box-shadow:inset 0 0 0 1px #ffffff59}.entete .btn::after{display:none}.entete .btn:hover{background:#fff;color:var(--marine)}
+nav.o{position:sticky;top:0;z-index:20;padding:0 calc(var(--m) - 13px);display:flex;justify-content:flex-start;gap:clamp(0px,1vw,16px);color:#fff;transition:background .3s}.colle nav.o{background:#0D1F3Ce3;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+nav.o a{position:relative;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap;min-height:54px;padding:0 13px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;text-shadow:0 1px 8px #081529b3;opacity:.88;transition:opacity .2s}nav.o a:hover,nav.o a[aria-current]{opacity:1}nav.o a::after{content:"";position:absolute;left:13px;right:13px;bottom:8px;height:3px;border-radius:3px;background:#fff;transform:scaleX(0);transition:transform .25s}nav.o a:hover::after,nav.o a[aria-current]::after{transform:none}
+@media(max-width:1000px){.entete .btn{display:none}.rond img{width:58px}.entete{gap:14px}nav.o{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:0 calc(var(--g) - 8px)}nav.o a{white-space:normal;line-height:1.2;font-size:14px;padding:4px 5px 8px;min-height:50px}nav.o a::after{left:5px;right:5px;bottom:3px}}
+@media(max-width:800px){nav.o a{font-size:13px}}
+@media(max-width:600px){.entete{flex-wrap:wrap;gap:0 10px;padding:8px var(--g) 2px}.reseaux{order:-1;width:100%}.rond img{width:44px}.nomclub{font-size:min(6.7vw,30px)}nav.o{grid-template-columns:repeat(4,minmax(0,1fr));padding:0 8px}nav.o a{min-height:40px;padding:3px 1px 6px}}
 </style>
-</head>
-<body>
-<nav>
-  <div class="nav-logo" id="logo-home">
-    <img src="images/image_01.png" alt="La Boule du Parc La Fontaine" style="height:34px;width:auto;">
-  </div>
-  <div class="nav-links"><a href="#" id="tab-index" class="nav-tab">Accueil</a>
-    <a href="#" id="tab-calendrier" class="nav-tab">Calendrier 2027</a>
-    <a href="#" id="tab-membre" class="nav-tab">Carte de membre</a>
-    <a href="#" id="tab-international" class="nav-tab">International de Montréal</a>
-    <a href="#" id="tab-services" class="nav-tab">Services</a>
-    <a href="#" id="tab-comite" class="nav-tab">Comité de direction</a>
-    <a href="#" id="tab-partenaires" class="nav-tab">Partenaires</a></div>
-<div style="display:flex;align-items:center;gap:0.5rem;margin-left:auto;flex-shrink:0;">
-    <a href="https://www.facebook.com/profile.php?id=100064806423804" target="_blank"
-       style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:6px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-       onmouseover="this.style.background='#1877F2';this.style.color='white'"
-       onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
-    <a href="https://www.instagram.com/labouleduparclafontaine/" target="_blank"
-       style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:6px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-       onmouseover="this.style.background='#E1306C';this.style.color='white'"
-       onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-    <a href="https://chat.whatsapp.com/EbKXTeT5QOq8NpgWtSm1xC" target="_blank"
-       style="display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:6px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-       onmouseover="this.style.background='#25D366';this.style.color='white'"
-       onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-  </div>
-</nav>
 
-<div id="page-index" class="page-section" style="display:none;">
-
-<section class="hero">
-  <!-- VIDEO BACKGROUND -->
-  <div class="hero-video-bg">
-    <video autoplay muted loop playsinline disablepictureinpicture
-      src="hero-bg.mp4"
-      title="La Boule du Parc La Fontaine">
-    </video>
-  </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-dots"></div>
-  <div class="hero-left">
-    <div class="hero-badge">Plus ancien club de pétanque en Amérique du Nord — depuis 1956</div>
-    <h1 class="hero-title">LA BOULE<br>DU PARC<br><span class="italic">La Fontaine</span></h1>
-    <p class="hero-desc"><strong>Jouez. Compétitionnez. Vibrez.</strong><br>Au cœur de Montréal, sur les terrains légendaires du Parc La Fontaine, une communauté de passionnés t'attend.</p>
-    <div class="hero-actions">
-      <a href="membre.html" class="btn-primary">Devenir membre 2027</a>
-      <a href="calendrier.html" class="btn-ghost">Voir le calendrier →</a>
-    </div>
-    <div style="display:flex;align-items:center;gap:1rem;margin-top:1.5rem;margin-bottom:0.5rem;">
-    <span style="font-size:0.72rem;color:rgba(255,255,255,0.4);letter-spacing:0.08em;text-transform:uppercase;">Suivez-nous</span>
-    <div style="display:flex;align-items:center;gap:0.75rem;">
-  <a href="https://www.facebook.com/profile.php?id=100064806423804" target="_blank"
-     style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-     onmouseover="this.style.background='#1877F2';this.style.color='white'"
-     onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
-  <a href="https://www.instagram.com/labouleduparclafontaine/" target="_blank"
-     style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-     onmouseover="this.style.background='#E1306C';this.style.color='white'"
-     onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-  <a href="https://chat.whatsapp.com/EbKXTeT5QOq8NpgWtSm1xC" target="_blank"
-     style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:8px;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.6);text-decoration:none;transition:all 0.2s;"
-     onmouseover="this.style.background='#25D366';this.style.color='white'"
-     onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='rgba(255,255,255,0.6)'"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
-</div>
-  </div>
-  <div class="hero-stats">
-      <div><div class="stat-num">70<span>+</span></div><div class="stat-label">Ans d'histoire</div></div>
-      <div><div class="stat-num">1<span>er</span></div><div class="stat-label">En Amérique du Nord</div></div>
-      <div><div class="stat-num">100<span>+</span></div><div class="stat-label">Membres actifs</div></div>
-    </div>
-  </div>
-  <div class="hero-right" style="margin-left:auto;display:flex;justify-content:flex-end;align-items:center;padding-right:2rem;position:relative;z-index:3;flex-shrink:0;width:320px;">
-    
-    <div class="boule-wrap">
-      
-      
-      
-      <img src="images/image_02.png" alt="Logo" style="width:200px;height:auto;display:block;">
-    </div>
-  </div>
+<header class="barre"><div class="entete"><a class="rond" href="#accueil" aria-label="La Boule du Parc La Fontaine, accueil"><img src="img/ecusson.png" alt=""></a><a class="nomclub" href="#accueil">La Boule du Parc La&nbsp;Fontaine</a><div class="reseaux"><a href="https://www.facebook.com/profile.php?id=100064806423804" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/labouleduparclafontaine/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a><a href="https://chat.whatsapp.com/EbKXTeT5QOq8NpgWtSm1xC" target="_blank" rel="noopener" aria-label="Groupe WhatsApp" title="Groupe WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><a href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener" aria-label="Nous écrire sur Messenger" title="Nous écrire sur Messenger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.921 1.454 5.53 3.728 7.256V22l3.405-1.869c.909.252 1.871.389 2.867.389 5.523 0 10-4.145 10-9.277C22 6.145 17.523 2 12 2zm1.044 12.49l-2.548-2.714-4.973 2.714 5.469-5.804 2.61 2.714 4.911-2.714-5.469 5.804z"/></svg></a></div><a class="btn" href="#membre">Devenir membre</a></div>
+<nav class="o" id="nav" aria-label="Menu principal"><a href="#accueil">Accueil</a><a href="#calendrier">Calendrier 2027</a><a href="#membre">Carte de membre</a><a href="#international">International de Montréal</a><a href="#services">Services</a><a href="#comite">Comité de direction</a><a href="#partenaires">Partenaires</a></nav></header>
+<main>
+<section data-page="accueil">
+<style>
+.hero{position:relative;color:#fff;min-height:clamp(860px,86vw,1320px);margin-top:-150px;padding:200px var(--m) 100px;display:flex;align-items:center;overflow:clip;background:radial-gradient(70% 80% at 45% 40%,var(--roi),#1B3F7E00),var(--marine)}
+/* Vidéo bord à bord partout. Fichier hero-l (plans larges de la vidéo et photos horizontales, montés) au-delà de 1000 px, hero-v (verticale d'origine) en dessous */
+.hero video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0D1F3Cd0,#0D1F3C80 13%,#0D1F3C00 26%),radial-gradient(46% 38% at 16% 54%,#0009,#0000);pointer-events:none}
+.hero .txt{position:relative;z-index:1;width:100%}.lu{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hero .chapo{text-shadow:0 2px 14px #081529cc,0 0 3px #08152980;max-width:min(40ch,100%);margin-top:0;color:#fff;font-size:18px;text-wrap:pretty}.hero .chapo b{display:block;margin-bottom:18px;color:#fff;font:400 clamp(38px,5.6vw,84px)/1.12 var(--t);text-transform:uppercase}.hero .chapo b span{display:block}.hero .chapo br{display:none}.hero .act{margin-top:28px}
+#pause{position:absolute;z-index:2;right:var(--m);bottom:124px;width:48px;height:48px;border-radius:50%;border:0;background:#ffffff2e;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .25s}#pause:hover{background:#ffffff57}#pause svg{width:18px}
+@media(max-width:1000px){.hero{--v:min(178.8vw,960px);min-height:0;padding:calc(var(--v) - 260px) var(--m) 84px;display:block}.hero video{width:100%;height:var(--v);--f:linear-gradient(#000 86%,#0000);-webkit-mask:var(--f);mask:var(--f)}.hero::after{background:linear-gradient(#0D1F3Cd0,#0D1F3C80 13%,#0D1F3C00 26%),linear-gradient(#0D1F3C00 calc(var(--v) - 400px),#0D1F3Cd9 calc(var(--v) - 130px),#0D1F3C var(--v))}.hero .chapo b{font-size:clamp(27px,6.6vw,52px);margin-bottom:10px}.hero .chapo b span{display:inline}.hero .chapo{max-width:48ch;text-shadow:0 1px 10px #081529b3}#pause{bottom:auto;top:calc(var(--v) - 320px)}}
+@media(max-width:600px){.hero{margin-top:-186px}.hero .chapo{font-size:16px}}@media(max-width:480px){.hero{padding-top:calc(var(--v) - 110px)}.hero::after{background:linear-gradient(#0D1F3Cd0,#0D1F3C80 20%,#0D1F3C00 36%),linear-gradient(#0D1F3C00 calc(var(--v) - 190px),#0D1F3Cc7 var(--v))}#pause{top:calc(var(--v) - 180px)}}
+.hero+.feuille{margin-top:calc(-1*clamp(30px,4.4vw,64px));z-index:3}.prochain{position:relative;z-index:4;margin:0 var(--m);top:clamp(24px,3.2vw,46px);padding:24px 28px 24px 38px;border-radius:var(--r);background:linear-gradient(100deg,var(--bleu),var(--roi));color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:18px 40px;}
+.prochain p{color:#DCE8FB}.prochain h2{font-size:clamp(24px,2.7vw,38px)}.cpt{display:flex;gap:8px}.cpt div{width:72px;padding:8px 0 9px;border-radius:18px;background:#ffffff1c;text-align:center;font-size:13px;line-height:1.3}.cpt b{display:block;font:400 31px/1.2 var(--t);font-variant-numeric:tabular-nums}
+@media(max-width:1000px){.prochain{grid-template-columns:minmax(0,1fr) auto;padding:22px 24px;}.prochain .btn{display:none}}@media(max-width:600px){.prochain{grid-template-columns:minmax(0,1fr);}.cpt div{flex:1}}
+.ident{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,100px);align-items:center}.collage{position:relative;aspect-ratio:1/1.02}.collage .biais{position:absolute;inset:0 6%}.collage p{position:absolute;right:-1%;top:9%;background:#fff;border-radius:99px;padding:12px 24px;font-weight:700;box-shadow:0 18px 36px -14px #0D1F3C80}
+.chif{display:flex;flex-wrap:wrap;gap:18px 40px;margin:32px 0}.chif b{display:block;font:400 clamp(46px,5vw,72px)/1.1 var(--t);background:linear-gradient(170deg,var(--bleu),var(--marine) 75%);-webkit-background-clip:text;background-clip:text;color:transparent}.chif span{color:var(--doux);font-size:15px}
+.val{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.val>*{padding:20px 22px;border-radius:24px;background:var(--brume);transition:background .3s,color .3s,translate .3s}.val>:nth-child(1){border-top-left-radius:4px}.val>:nth-child(4){border-bottom-right-radius:4px}.val p{color:var(--doux);font-size:15px;margin-top:4px;transition:color .3s}.val a{display:flex;flex-direction:column;color:inherit;text-decoration:none}.vers{margin-top:auto;padding-top:12px;font-size:14px;font-weight:600;color:var(--bleu);transition:color .3s}.vers::after{content:" →"}.val a:hover .vers{color:#fff}.val a:hover{background:var(--marine);color:#fff;translate:0 -4px}.val a:hover p{color:var(--ciel)}
+@media(max-width:860px){.ident{grid-template-columns:minmax(0,1fr)}.collage{max-width:560px}}@media(max-width:420px){.val{grid-template-columns:minmax(0,1fr)}}
+/* Panneaux inclinés qui s'ouvrent au survol */
+.eventail{display:flex;gap:16px;height:560px;padding:0 34px}.eventail a{flex:1 1 0;min-width:0;color:#fff;text-decoration:none}.eventail img{transition:scale .6s}.eventail a:hover img{scale:1.04}.eventail a::after{content:"";position:absolute;inset:0;background:linear-gradient(#0D1F3C00 30%,#0D1F3Cf2 78%)}
+.eventail div{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:30px 34px 32px 62px;transform:skewX(7deg)}.eventail h3{font:400 clamp(26px,2.5vw,36px)/1.15 var(--t);text-transform:uppercase}.eventail p{margin:8px 0 16px;color:#DCE8FB}.fl{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--marine);font-weight:700}
+@media(max-width:860px){.eventail{flex-direction:column;height:auto;padding:0}.eventail a,.eventail a:hover{flex:none;height:340px;transform:none}.eventail a>img{transform:none;inset:0;width:100%}.eventail div{transform:none;padding:26px}}
+.pret{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:center;gap:clamp(30px,5vw,80px);overflow:clip}.pret h2{font-size:clamp(50px,6vw,92px)}
+.mosa{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,clamp(170px,19vw,280px));gap:14px;margin-right:calc(-1*var(--m) - 40px)}.mosa .biais:nth-child(1){grid-column:span 3}.mosa .biais:nth-child(2){grid-column:span 2}.mosa .biais:nth-child(3){grid-column:span 2;margin-left:-34px;margin-right:34px}.mosa .biais:nth-child(4){grid-column:span 3;margin-left:-34px}.mosa img{transition:scale .6s}.mosa .biais:hover img{scale:1.06}
+@media(max-width:760px){.pret{grid-template-columns:minmax(0,1fr)}.mosa{grid-template-rows:repeat(2,38vw)}.mosa .biais:nth-child(3){margin-left:-18px;margin-right:18px}.mosa .biais:nth-child(4){margin-left:-18px}}
+</style>
+<div class="hero"><video id="film" poster="img/hero-v.jpg" autoplay muted loop playsinline aria-label="Moments de tournoi au parc La Fontaine"><source src="img/hero-large.mp4" type="video/mp4" media="(min-width:1001px)"><source src="img/hero-v.mp4" type="video/mp4"></video><div class="txt"><h1 class="lu">La Boule du Parc La Fontaine</h1><p class="chapo"><b><span>Jouez.</span> <span>Compétitionnez.</span> <span>Vibrez.</span></b><br>Le plus ancien club de pétanque en Amérique du Nord, au cœur de Montréal depuis 1956.</p><div class="act"><a class="btn clair" href="#membre">Devenir membre 2027</a><a class="btn verre" href="#calendrier">Calendrier</a></div></div><button id="pause" aria-label="Mettre la vidéo en pause"></button></div>
+<div class="feuille"><div class="prochain" id="prochain"></div>
+<div class="b ident"><div class="collage monte"><div class="biais"><img src="img/ph-tshirts.jpg" alt="Deux joueurs de dos avec le T-shirt et l'écusson du club" style="object-position:58% 50%"></div></div>
+<div><h2>Plus qu'un club, une institution</h2><p class="chapo">Depuis 70 ans, nous faisons vivre la pétanque au cœur de Montréal.</p><div class="chif"><div><b>70+</b><span>ans d'histoire</span></div><div><b>1er</b><span>en Amérique du Nord</span></div><div><b>100+</b><span>membres actifs</span></div></div>
+<div class="val"><a href="#calendrier"><h3>Compétition</h3><p>Des tournois réguliers pour tous les niveaux.</p><span class="vers">Calendrier 2027</span></a><a href="https://www.facebook.com/profile.php?id=100064806423804" target="_blank" rel="noopener"><h3>Communauté</h3><p>Une famille de passionnés qui grandit chaque saison.</p><span class="vers">Page Facebook</span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Terrain+de+p%C3%A9tanque%2C+parc+La+Fontaine%2C+Montr%C3%A9al&amp;query_place_id=ChIJ9bEZXMYbyUwR8HIg0yfWM7c" target="_blank" rel="noopener"><h3>Emplacement</h3><p>En plein cœur du parc La Fontaine.</p><span class="vers">Google Maps</span></a><div><h3>Excellence</h3><p>Premier club au Canada, référence nationale.</p></div></div></div></div>
+<style>
+.legendes{margin:0 clamp(8px,1.6vw,24px) clamp(56px,7vw,108px);padding:clamp(28px,3.4vw,48px) calc(var(--m) - clamp(8px,1.6vw,24px));border-radius:clamp(26px,3.6vw,52px);color:#fff;background:radial-gradient(60% 90% at 85% 10%,var(--roi),#1B3F7E00),var(--marine)}.legendes h2{font-size:clamp(24px,2.3vw,33px);text-align:center;max-width:none}
+/* Une carte par joueur, une seule rangée ; elle défile de côté sur téléphone */
+.legendes ul{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(228px,1fr);overflow-x:auto;scrollbar-width:none;gap:14px;margin-top:24px}.legendes li{position:relative;aspect-ratio:4/4.7;border-radius:var(--r);overflow:hidden}.legendes li.vide{border:2px dashed #ffffff33;display:grid;place-items:center;color:var(--ciel);font-size:15px}
+.legendes img{width:100%;height:100%;object-fit:cover}.legendes li:not(.vide)::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(#0D1F3C00,#0D1F3Cf0 80%)}.legendes li div{position:absolute;z-index:1;left:16px;right:10px;bottom:16px}.legendes h3{font:400 24px/1.15 var(--t);text-transform:uppercase}.legendes li p{font-size:14px;line-height:1.4;color:#DCE8FB}.legendes .cred{color:var(--ciel)}
+.rang{position:relative}.defil{position:absolute;z-index:2;top:50%;width:48px;height:48px;margin-top:-24px;border:0;border-radius:50%;background:#fff;color:var(--marine);font:600 20px/1 Inter,sans-serif;cursor:pointer;box-shadow:0 6px 20px #0006}.defil.g{left:-22px}.defil.d{right:-22px}.defil[hidden]{display:none}.defil:focus-visible{outline:3px solid var(--ciel);outline-offset:3px}@media(max-width:900px){.defil{display:none}}
+@media(max-width:900px){.legendes ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(66vw,260px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.legendes li{scroll-snap-align:start}}
+</style>
+<div class="legendes"><h2>Ils ont foulé nos terrains</h2>
+<div class="rang"><ul tabindex="0" aria-label="Joueurs de renommée mondiale passés au club"><li><img src="img/quintais-a.jpg" alt="Philippe Quintais lance une boule, accroupi, avec le T-shirt du club" style="object-position:46% 30%"><div><h3>Philippe Quintais</h3><p>Festi-Pétanque de Longueuil 2025</p></div></li><li><img src="img/hureau.jpg" alt="Damien et Christophe Hureau avec un coéquipier, au bord du terrain, au parc La Fontaine" style="object-position:50% 0"><div><h3>Damien et Christophe Hureau</h3><p>2e International de Montréal, 2026</p></div></li><li><img src="img/christian.jpg" alt="Christian Andriantseheno, accroupi dans le cercle, vient de lancer sa boule au parc La Fontaine" style="object-position:50% 0"><div><h3>Christian Andriantseheno</h3><p>Tournoi Madagascar 2025, au parc La Fontaine</p></div></li><li><img src="img/jordan.jpg" alt="Jordan Clodic, accroupi dans le cercle, suit sa boule des yeux" style="object-position:50% 0"><div><h3>Jordan Clodic</h3><p>2e International de Montréal, 2026</p></div></li><li><img src="img/cedric.jpg" alt="Cedric Lefoll, debout, suit des yeux la boule qu'il vient de lancer" style="object-position:50% 0"><div><h3>Cedric Lefoll</h3><p>2e International de Montréal, 2026</p></div></li><li><img src="img/patrick.jpg" alt="Patrick Messonnier, accroupi dans le cercle, observe le terrain" style="object-position:50% 0"><div><h3>Patrick Messonnier</h3><p>2e International de Montréal, 2026</p></div></li><li><img src="img/tanguy.jpg" alt="Tanguy Penin, souriant, avec un bob rouge et blanc et le T-shirt bleu du club" style="object-position:50% 0"><div><h3>Tanguy Penin</h3><p>2e International de Montréal, 2026</p></div></li><li><img src="img/trio.jpg" alt="Océanne Bodenghiem, Céline Lebossé et Amélie Romuald côte à côte, au parc La Fontaine" style="object-position:50% 0"><div><h3>Océanne Bodenghiem, Céline Lebossé, Amélie Romuald</h3><p>2e International de Montréal, 2026</p></div></li></ul><button class="defil g" type="button" aria-label="Joueurs précédents" hidden>←</button><button class="defil d" type="button" aria-label="Joueurs suivants" hidden>→</button></div><p class="cred">Photos : Le Treiz Pétanque et Benjamin J. Médam.</p></div>
+<div class="b" style="padding-top:0"><div class="tete"><h2>Rejoins l'action</h2><a class="btn" href="#services">Tous les services</a></div><div class="eventail monte">
+<a class="biais" href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener"><img src="img/ph-mesure.jpg" style="object-position:62% 50%" alt=""><div><h3>Bénévolat</h3><p>Au comité, sur les terrains ou au bar : viens prêter main-forte.</p><span class="fl">→</span></div></a>
+<a class="biais" href="#services"><img src="img/corporatif.jpg" style="object-position:50% 5%" alt=""><div><h3>Événements corporatifs</h3><p>Un team building original, à partir de 16 personnes.</p><span class="fl">→</span></div></a>
+<a class="biais" href="#services"><img src="img/ph-mains.jpg" style="object-position:74% 50%" alt=""><div><h3>Location d'équipement</h3><p>Des boules de qualité, à partir de 10 personnes.</p><span class="fl">→</span></div></a></div></div></div>
+<div class="b nuit pret"><div><h2>Prêt à jouer ?</h2><p class="chapo">Les terrains du parc La Fontaine t'attendent.</p><div class="act"><a class="btn clair" href="#membre">Obtenir ma carte</a><a class="btn verre" href="#calendrier">Calendrier</a></div></div>
+<div class="mosa monte"><div class="biais"><img src="img/ph-g2.jpg" alt="Lancer devant le chalet du parc" style="object-position:50% 6%"></div><div class="biais"><img src="img/ph-g5.jpg" alt="Joueur prêt à pointer" style="object-position:50% 30%"></div><div class="biais"><img src="img/ph-g7.jpg" alt="Trois joueuses en discussion" style="object-position:60% 28%"></div><div class="biais"><img src="img/ph-g3.jpg" alt="Lancer sous un ciel nuageux" style="object-position:50% 5%"></div></div></div>
 </section>
+<style>
+.page{color:#fff;padding:clamp(34px,5vw,76px) var(--m) clamp(44px,5.4vw,84px)}.page .chapo{max-width:60ch}
+</style>
+<section data-page="calendrier" hidden><div class="page"><div><h1>Calendrier 2027</h1><p class="chapo">Huit rendez-vous, de mai à septembre, au parc La Fontaine.</p><a class="btn clair tele" href="Calendrier-2027-La-Boule-du-Parc-La-Fontaine.pdf" download>Télécharger le calendrier en PDF</a></div></div>
+<style>
+.saison{position:relative;display:grid;gap:14px}.saison::before{content:"";position:absolute;left:54px;top:40px;bottom:40px;width:3px;background:linear-gradient(var(--ciel),var(--marine))}
+.match{position:relative;display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:8px 28px;align-items:center;padding:12px 30px 12px 0;border-radius:99px;transition:background .25s,translate .25s}.match:hover{background:var(--brume);translate:8px 0}
+.match time{width:110px;height:110px;border-radius:50%;background:#fff;border:3px solid var(--marine);display:grid;place-content:center;text-align:center;font-weight:600;font-size:14px;line-height:1.2;transition:background .25s,color .25s}.match:hover time{background:var(--marine);color:#fff}.match time b{display:block;font:400 42px/1.1 var(--t)}
+.match h3{font:400 clamp(22px,2.3vw,31px)/1.2 var(--t);text-transform:uppercase}.match p{color:var(--doux);margin-top:3px}.match .h{border-radius:99px;background:var(--brume);padding:9px 20px;font-weight:700;white-space:nowrap}.match:hover .h{background:#fff}
+.match.grand,.match.grand:hover{background:linear-gradient(100deg,var(--bleu),var(--marine) 70%);color:#fff;box-shadow:0 26px 44px -24px var(--marine)}.match.grand time{background:#fff;color:var(--marine);border-color:#fff}.match.grand p{color:#DCE8FB}.match.grand .h{background:#ffffff24}
+@media(max-width:640px){.saison::before{left:40px}.match{grid-template-columns:84px minmax(0,1fr);gap:4px 16px;border-radius:42px;padding:10px 16px 10px 0}.match time{width:84px;height:84px;grid-row:1/3;font-size:13px}.match time b{font-size:31px}.match>div{align-self:end}.match .h{justify-self:start;padding:3px 13px;font-size:14px}.match h3{font-size:21px}.match p{font-size:15px}.match.grand{padding-block:16px}}
+.infos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.infos div{background:var(--brume);border-radius:28px;padding:28px}.infos p{margin-top:6px;color:var(--doux)}@media(max-width:700px){.infos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="feuille"><div class="b"><ol class="saison" id="matchs"></ol><div class="infos" style="margin-top:72px"><div><h3>Les détails</h3><p>Annoncés deux semaines avant chaque tournoi.</p></div><div><h3>Non-membres</h3><p>10 $ de plus sur les tournois concernés.</p></div><div><h3>Carte de membre</h3><p>20 $, en vente sur place ou <a href="#membre">en ligne</a>.</p></div></div></div></div></section>
+<section data-page="membre" hidden><div class="page"><div><h1>Carte de membre 2027</h1><p class="chapo">Un geste pour le club, des avantages toute la saison.</p></div></div>
+<style>
+.formules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.formules article{display:flex;flex-direction:column;perspective:1100px}
+.plastique{--x:0;--y:0;position:relative;overflow:hidden;aspect-ratio:1.586;border-radius:26px;padding:7%;display:grid;grid-template-columns:minmax(0,1fr) 34%;align-content:space-between;background:linear-gradient(125deg,var(--bleu),var(--marine) 55%,var(--nuit));color:#fff;box-shadow:0 34px 50px -26px var(--marine);margin-bottom:34px;transform:rotateY(calc(var(--x)*14deg)) rotateX(calc(var(--y)*-12deg));transition:transform .2s ease-out}
+.plastique::after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,#fff0 42%,#ffffff3d 50%,#fff0 58%);translate:calc(var(--x)*50%) 0;pointer-events:none}
+.plastique .gros{font-size:clamp(28px,3.9vw,56px)}.plastique img{justify-self:end}.plastique span{align-self:end;font-weight:600}.plastique b{font:400 clamp(30px,4vw,56px)/1 var(--t);text-align:right;align-self:end}
+.plastique.b2{background:linear-gradient(125deg,#fff,#E6EDF8 60%,var(--ciel));color:var(--marine)}.plastique.b2 img{background:var(--marine);border-radius:50%;padding:9px}
+.prix{display:flex;justify-content:space-between;align-items:center;gap:16px}.prix h3{font-size:23px}.prix b{white-space:nowrap;font:400 56px/1.1 var(--t)}.puces li{padding:11px 0 11px 36px;position:relative}.puces li::before{content:"";position:absolute;left:0;top:15px;width:18px;height:18px;border-radius:50%;background:var(--marine);scale:.5}.puces{margin:16px 0 26px}.formules .btn{margin-top:auto;justify-content:space-between}.formules small{font-size:15px;color:var(--doux);text-align:center;margin-top:10px}
+@media(max-width:680px){.formules{grid-template-columns:minmax(0,1fr);gap:60px}.plastique .gros{font-size:10vw}}
+.deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px clamp(32px,6vw,96px);align-items:center}.deux p+p{margin-top:16px}@media(max-width:760px){.deux{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="feuille"><div class="b formules">
+<article><div class="plastique"><p class="gros">Membre<br>2027</p><img src="img/ecusson.png" alt=""><span>Adhésion simple</span></div><div class="prix"><h3>Adhésion simple</h3><b>20 $</b></div><ul class="puces"><li>Soutien direct au club</li><li>5 $ de rabais sur les tournois concernés</li><li>Repas de fin d'année offert</li></ul><a class="btn" target="_blank" rel="noopener" href="https://checkout.square.site/merchant/ML1SJ9NJPDX69/checkout/MG4K5J7EKIJ4SE42NQQSVQEG">Acheter en ligne</a><small>ou en vente sur place</small></article>
+<article><div class="plastique b2"><p class="gros">Membre<br>2027</p><img src="img/ecusson.png" alt=""><span>Adhésion et T-shirt</span></div><div class="prix"><h3>Adhésion et T-shirt</h3><b>40 $</b></div><ul class="puces"><li>Tous les avantages de l'adhésion simple</li><li>Le T-shirt du club</li><li>5 $ de rabais sur le T-shirt (25 $ seul)</li></ul><a class="btn" target="_blank" rel="noopener" href="https://checkout.square.site/merchant/ML1SJ9NJPDX69/checkout/KLD5WQUV2BPS2AI4OE2WKU2G">Acheter en ligne</a><small>ou en vente sur place</small></article></div></div>
+<div class="b nuit deux"><h2>Les terrains sont ouverts à tous</h2><div><p>La carte n'est pas obligatoire pour venir jouer. Adhérer, c'est un soutien direct et concret : les membres nous permettent d'organiser la saison, d'entretenir les terrains et de financer les tournois.</p><p>Une question ? <a href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener">Écris-nous sur Messenger</a>.</p></div></div></section>
+<section data-page="international" hidden><div class="page"><div><h1>International de Montréal</h1><p class="chapo">Le grand rendez-vous de la pétanque canadienne.</p></div></div>
+<style>
+.edition{position:relative;border-radius:clamp(28px,4vw,56px);background:radial-gradient(70% 120% at 85% 30%,var(--bleu),var(--marine) 70%);color:#fff;padding:clamp(28px,5vw,72px);display:grid;}.edition .gros{font-size:clamp(48px,7.4vw,112px);line-height:1.22}.edition ul{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.edition li{padding:9px 18px;border-radius:99px;background:#ffffff21;font-weight:600}.edition p:last-child{color:#DCE8FB}
+@media(max-width:600px){.edition{grid-template-columns:minmax(0,1fr)}}
+.ong{display:flex;padding:5px;border-radius:99px;background:var(--brume)}.ong button{min-height:46px;padding:0 26px;border:0;border-radius:99px;background:none;color:inherit;font:700 16px Inter,sans-serif;cursor:pointer}.ong button[aria-pressed=true]{background:var(--marine);color:#fff}
+.bilan{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.bilan figure img{width:100%;aspect-ratio:.773;object-fit:cover;border-radius:var(--r);margin-bottom:18px;box-shadow:0 30px 44px -28px var(--marine)}.bilan figure img[src$=png]{aspect-ratio:1;padding:16%;object-fit:contain;background:var(--marine)}.bilan .btn{width:100%;justify-content:space-between}.bilan .chif{margin:0 0 26px}
+.tableau{border-radius:32px;background:var(--brume);padding:8px;margin-bottom:18px}.tableau .or{border-radius:26px;background:linear-gradient(100deg,var(--marine),var(--roi));color:#fff;padding:20px 24px;display:flex;align-items:center;gap:20px}.tableau .or b{flex:none;width:58px;height:58px;border-radius:50%;background:#fff;color:var(--marine);display:grid;place-items:center;font:400 28px/1 var(--t)}.tableau .or span{display:block;color:var(--ciel);font-size:14px}.tableau .or strong{font-size:18px;line-height:1.35;display:block}
+.tableau li{display:grid;grid-template-columns:124px minmax(0,1fr);gap:2px 16px;padding:12px 24px}.tableau li+li{border-top:1px solid var(--trait)}.tableau li span{color:var(--doux)}
+@media(max-width:760px){.bilan{grid-template-columns:minmax(0,1fr)}.bilan figure{max-width:290px}.tableau li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="feuille"><div class="b"><div class="edition"><div><h3>3e édition, 2027</h3><p class="gros">31 juillet<br>1er août</p><ul><li>8h30</li><li>Triplette, montée libre</li><li>Parc La Fontaine</li></ul><p>Les détails et les inscriptions seront annoncés prochainement.</p></div></div></div>
+<style>
+.ed{padding-top:0}.ed+.ed{margin-top:clamp(20px,3vw,40px)}.ed>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;padding-top:34px;border-top:2px solid var(--marine);margin-bottom:28px}.ed h2{font-size:clamp(64px,9vw,132px);line-height:1}.ed header p{font-weight:600;color:var(--doux)}.ed .chif{margin:0 0 8px}.ed .chif b{font-size:clamp(34px,3.6vw,52px)}
+.duo{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:14px}.film2{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;background:var(--nuit)}.duo img{width:100%;height:100%;object-fit:cover;transition:scale .6s}.duo a:hover img{scale:1.04}.film2::after{content:"";position:absolute;inset:0;background:linear-gradient(#0D1F3C1a 50%,#0D1F3Cd1)}
+.film2 i{position:absolute;z-index:1;left:50%;top:48%;translate:-50% -50%;width:clamp(64px,7.4vw,104px);aspect-ratio:1;border-radius:50%;background:#fff;color:var(--marine);display:grid;place-items:center;box-shadow:0 0 0 10px #ffffff40;transition:scale .3s}.film2:hover i{scale:1.1}.film2 svg{width:38%;margin-left:8%}.film2 span{position:absolute;z-index:1;left:clamp(18px,2.4vw,34px);bottom:clamp(14px,2vw,26px);font-weight:700;font-size:18px}.duo>div{position:relative;border-radius:var(--r);overflow:hidden}.duo>div img{position:absolute;inset:0}
+.podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:14px 0}.podium article{background:var(--brume);border-radius:var(--r);padding:24px 26px}.podium h3{font:400 26px/1.2 var(--t);text-transform:uppercase;margin-bottom:12px}.podium span{display:block;color:var(--doux);font-size:14px}.podium strong{display:block;font-size:17px;line-height:1.4;margin-bottom:12px}.podium details{margin-top:14px;border-top:1px solid var(--trait)}.podium summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px}.podium summary::after{content:"+";font-size:20px}.podium details[open] summary::after{content:"–"}.podium li{padding:7px 0}
+.cred{color:var(--doux);font-size:14px;margin-top:12px}
+.galerie{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(130px,17vw,235px);grid-auto-flow:dense;gap:14px}.galerie button{padding:0;border:0;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--brume);position:relative}.galerie img{width:100%;height:100%;object-fit:cover;transition:scale .6s}.galerie button:hover img{scale:1.06}.galerie .a{grid-column:span 2;grid-row:span 2}.galerie .l{grid-column:span 2}.galerie .h{grid-row:span 2}.galerie .h img{object-position:58% 50%}
+@media(max-width:700px){.galerie{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:34vw;gap:10px}}
+#loupe{border:0;padding:0;background:none;max-width:min(94vw,1400px);max-height:92vh;margin:auto}#loupe::backdrop{background:#081529e6}#loupe img{max-width:100%;max-height:86vh;border-radius:var(--r)}#loupe button{position:absolute;right:14px;top:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--marine);font-size:22px;cursor:pointer}
+@media(max-width:620px){.duo{grid-template-columns:minmax(0,1fr)}.duo>div{aspect-ratio:4/3}.duo>div img{object-position:50% 30%}}
+</style>
+<div id="editions" style="padding-bottom:clamp(40px,6vw,90px)"></div><dialog id="loupe" aria-label="Photo agrandie"><img src="data:," alt=""><button aria-label="Fermer">×</button></dialog></div></section>
+<section data-page="services" hidden><div class="page"><div><h1>Nos services</h1><p class="chapo">Événements corporatifs et location d'équipement au parc La Fontaine.</p></div></div>
+<style>
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,7vw,110px);align-items:center}.serv+.serv{padding-top:0}.serv .biais{aspect-ratio:1.02;margin:0 5%}.serv.inv .biais{order:2}@media(max-width:760px){.serv{grid-template-columns:minmax(0,1fr)}.serv .biais{order:-1!important;aspect-ratio:1.3}}
+</style>
+<div class="feuille"><div class="b serv"><div class="biais monte"><img src="img/corporatif.jpg" style="object-position:50% 9%" alt="Partie en groupe au parc"></div><div><h2>Événement corporatif</h2><ul class="puces"><li>Détente, compétition amicale et convivialité</li><li>À partir de 16 participants</li><li>Team building, fête d'entreprise ou journée spéciale</li><li>Matériel et animation inclus</li></ul><a class="btn" href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener">Parler de mon projet</a></div></div>
+<div class="b serv inv"><div class="biais monte"><img src="img/location.jpg" alt="Boules sur le terrain"></div><div><h2>Location de boules</h2><ul class="puces"><li>Boules de qualité, prêtes à l'emploi</li><li>À partir de 10 personnes</li><li>Entre amis, en famille ou entre collègues</li><li>Sur place, au parc La Fontaine</li></ul><a class="btn" href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener">Réserver</a></div></div></div>
+<div class="b nuit deux"><h2>Écris-nous tôt</h2><p>Chaque activité est encadrée par nos bénévoles. Nous pouvons refuser une demande si aucun bénévole n'est disponible ou si la date est déjà prise. Contacte-nous le plus tôt possible pour vérifier les disponibilités.</p></div></section>
+<section data-page="comite" hidden><div class="page"><div><h1>Comité de direction</h1><p class="chapo">L'équipe de bénévoles qui fait vivre le club.</p></div></div>
+<style>
+/* Même carte pour tout le monde, bureau et administrateurs */
+.equipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:36px 22px;text-align:center}.equipe.bureau{margin-bottom:68px}.por{width:100%;max-width:180px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--brume);color:var(--marine);display:grid;place-items:center;font:400 38px/1 var(--t);margin:0 auto 14px}.por img{width:100%;height:100%;object-fit:cover;}.equipe h3{font-size:18px}.equipe p{color:var(--doux);font-size:16px}
+@media(max-width:860px){.equipe{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:520px){.equipe{grid-template-columns:repeat(2,minmax(0,1fr))}}.note{color:var(--doux);font-size:15px;margin-top:52px}
+</style>
+<div class="feuille"><div class="b"><h2 style="margin-bottom:42px">Le bureau</h2><div class="equipe bureau" id="bureau"></div><h2 style="margin-bottom:42px">Administrateurs</h2><div class="equipe" id="admins"></div></div></div>
+<div class="b nuit deux"><h2>Merci à nos bénévoles</h2><p>Ils travaillent sans relâche pour faire de La Boule du Parc La Fontaine le club que nous aimons.</p></div></section>
+<section data-page="partenaires" hidden><div class="page"><div><h1>Nos partenaires</h1><p class="chapo">Entreprises locales, clubs amis et artisans passionnés : merci.</p></div></div>
+<style>
+/* Sept cartes identiques ; la dernière rangée est centrée */
+.part{display:flex;flex-wrap:wrap;justify-content:center;gap:44px 24px}.part>*{flex:0 0 calc((100% - 72px)/4);text-decoration:none}.part img{display:block;width:100%;aspect-ratio:776/520;object-fit:cover;border-radius:var(--r);margin-bottom:18px;transition:translate .35s,box-shadow .35s}.part a:hover img{translate:0 -8px;box-shadow:0 30px 40px -24px var(--marine)}.part p{color:var(--doux);margin-top:4px;font-size:16px}
+@media(max-width:1000px){.part>*{flex-basis:calc((100% - 48px)/3)}}@media(max-width:700px){.part{gap:32px 16px}.part>*{flex-basis:calc((100% - 16px)/2)}}@media(max-width:440px){.part>*{flex-basis:100%}}
+</style>
+<div class="feuille"><div class="b part" id="part"></div></div>
+<div class="b nuit"><div class="tete" style="margin:0"><div><h2>Devenir partenaire</h2><p class="chapo">Soutiens le premier club de pétanque au Canada et fais-toi connaître auprès de sa communauté.</p></div><a class="btn clair" href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener">Nous contacter</a></div></div></section>
+</main>
+<style>
+.defile{overflow:hidden;padding:44px 0;-webkit-mask:linear-gradient(90deg,#0000,#000 8% 92%,#0000);mask:linear-gradient(90deg,#0000,#000 8% 92%,#0000)}.defile div{display:flex;width:max-content;animation:defile 45s linear infinite}.defile:hover div{animation-play-state:paused}.defile a{padding-right:18px}.defile img{width:180px;max-width:none;border-radius:24px}@keyframes defile{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.defile{overflow-x:auto}}
+footer{color:var(--ciel);background:linear-gradient(#0D1F3C,var(--nuit))}footer .b{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:36px clamp(32px,7vw,110px);padding-block:50px}footer a{text-decoration:none;min-height:36px;display:flex;align-items:center}footer a:hover{color:#fff}footer nav{columns:2;max-width:480px}footer p{color:#fff;font-weight:600}footer small{display:block;font-size:14px;padding:18px var(--g) 26px;text-align:center}@media(max-width:760px){footer .b{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="defile" id="logos"><div></div></div>
+<footer><div class="b"><img src="img/ecusson.png" alt="Écusson du club" width="120"><nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="#calendrier">Calendrier 2027</a><a href="#membre">Carte de membre</a><a href="#international">International de Montréal</a><a href="#services">Services</a><a href="#comite">Comité de direction</a><a href="#partenaires">Partenaires</a></nav><div><p>3819, avenue Calixa-Lavallée<br>Parc La Fontaine, Montréal</p><a href="https://share.google/CQY5hLrCfmBo6cGQA" target="_blank" rel="noopener">Voir sur la carte</a><div class="rs"><a href="https://www.facebook.com/profile.php?id=100064806423804" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/labouleduparclafontaine/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a><a href="https://chat.whatsapp.com/EbKXTeT5QOq8NpgWtSm1xC" target="_blank" rel="noopener" aria-label="Groupe WhatsApp" title="Groupe WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><a href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener" aria-label="Nous écrire sur Messenger" title="Nous écrire sur Messenger"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.921 1.454 5.53 3.728 7.256V22l3.405-1.869c.909.252 1.871.389 2.867.389 5.523 0 10-4.145 10-9.277C22 6.145 17.523 2 12 2zm1.044 12.49l-2.548-2.714-4.973 2.714 5.469-5.804 2.61 2.714 4.911-2.714-5.469 5.804z"/></svg></a></div></div></div><small>© 2026 La Boule du Parc La Fontaine. Photos de l'International : Benjamin J. Médam et Le Treiz Pétanque.</small></footer>
+<script>{
+const $=i=>document.getElementById(i),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=[["2027-05-15","15","mai","Vauclusienne d'ouverture","Seul, en doublette ou en triplette, montée libre","9h00","samedi 15 mai 2027"],
+["2027-05-29","29","mai","Tournoi Jean Rafa","Triplette montée libre, argent, bronze et femme, 3 défaites","8h30","samedi 29 mai 2027"],
+["2027-05-30","30","mai","Jean Rafa, suite et consolante","Suite du tournoi à 8h30, doublette montée libre à 10h00","8h30","dimanche 30 mai 2027"],
+["2027-06-12","12","juin","Tournoi Distillerie Rosemont","Doublette 1 or max, doublette femme si le nombre le permet, cadrage suisse","9h00","samedi 12 juin 2027"],
+["2027-07-31","31","juillet","3e International de Montréal","31 juillet et 1er août, triplette montée libre, informations à venir","8h30","samedi 31 juillet 2027",1],
+["2027-08-21","21","août","Tournoi Madagascar","Doublette montée libre, informations à venir","9h00","samedi 21 août 2027"],
+["2027-08-22","22","août","Tournoi Ernest Dalard","Triplette montée libre, triplette femme si le nombre le permet","9h00","dimanche 22 août 2027"],
+["2027-09-11","11","sept.","Méli-Mélo de fermeture","5 parties et repas de fin d'année","8h30","samedi 11 septembre 2027"]];
+$('matchs').innerHTML=T.map(t=>`<li class="match${t[7]?' grand':''}"><time datetime="${t[0]}"><span><b>${t[1]}</b>${t[2]}</span></time><div><h3>${t[3]}</h3><p>${t[4]}</p></div><span class="h">${t[5]}</span></li>`).join('');
+// Compte à rebours, heure de Montréal
+const quand=t=>{const[h,m]=t[5].split(/\s*h\s*/);return new Date(`${t[0]}T${h.padStart(2,'0')}:${(m||'0').padStart(2,'0')}:00-04:00`)};
+const p=T.find(t=>quand(t)>new Date());
+if(p){$('prochain').innerHTML=`<div><p>Prochain tournoi</p><h2>${p[3]}</h2><p>${p[6]}, ${p[5]}</p></div><div class="cpt" role="timer">${['jours','heures','min','sec'].map(u=>`<div><b></b>${u}</div>`).join('')}</div><a class="btn clair" href="#calendrier">Calendrier</a>`;
+const c=[...$('prochain').querySelectorAll('.cpt b')],tic=()=>{const s=Math.max(0,Math.floor((quand(p)-new Date())/1000));[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach((v,i)=>c[i].textContent=i?String(v).padStart(2,'0'):v)};tic();setInterval(tic,1000)}else $('prochain').hidden=true;
+
+const R={2026:{img:['affiche-2026.jpg',"Affiche de l'International 2026"],c:[['48','équipes'],['8 640 $','remis en bourses'],['2','jours']],t:[
+['A',['Vainqueurs','Yanick Laulhé, Redouane Hammouchane, Sébastien Gasc'],['Finalistes','Patrick Messonnier, Cedric Lefoll, Jordan Clodic'],['Demi-finale','Yann-Mathieu Pouplot, Thomas Pouplot, Philippe Decron'],['Demi-finale','Thierry Meyet, Taratra Rakotoninosy, Mamy Tiana'],['Quart de finale','Yassine Nouis, François Dube, Jery Tantely'],['Quart de finale','Damien Hureau, Christophe Hureau, Younes Kabbaj'],['Quart de finale','Lionel Albert, Rija Ramampiandra, Jimmy Ratompoary'],['Quart de finale','Tiana Robel, Nariliva Rasoanaivo, Ny Tiavina Razafimahay']],
+['B',['Vainqueurs','Celine Lebossé, Oceanne Bodenghiem, Amelie Romuald'],['Finalistes','Jean Calamia, Jean-Philippe Mouly, Alain Philouze'],['Demi-finale','Pascal Hénault, Yves Chenette, Dominique Coté'],['Demi-finale','Jean-Louis Meunier, Tony Bendi, Antoine Galindo']],
+['C',['Vainqueurs','Francis Dalard, Remi Vergez, Fedi Hassine'],['Finalistes','Antoine Mouillot, Thomas Lenglart, Sidi Mohammed Bah']]]},
+2025:{img:['ph25-a3.jpg','Médailles du tournoi 2025'],c:[['58','équipes'],['5 800 $','remis en bourses'],['2','jours']],t:[
+['A',['Vainqueurs','Hammouchane, Laulhé'],['Finalistes','Meyet, Rakotoninosy']],['B',['Vainqueurs','Rakotosalama, Randrianarisoa'],['Finalistes','Ramampiandra, Razafimanatsoa']],['C',['Vainqueurs','Lemelin, Aubin'],['Finalistes','Demirgil, Brayan']],['D',['Vainqueurs','Trudel, Boumazoued'],['Finalistes','X. Tanthavong, G. Tanthavong']]]}};
+
+/* Portraits du comité : ajouter ici initiales + fichier ; sans photo, la carte garde les initiales */
+const PF={AG:'geste-antoine-geoffroy-chaput',CC:'geste-christopher-cottone',NM:'geste-nicolas-marie',BS:'geste-bastien-sache-b',JR:'geste-jiven-ramdini',PH:'geste-pascal-henault',DS:'geste-damien-simonklein',JD:'geste-jeremy-denys',QD:'geste-quentin-delannoy',BF:'geste-bruno-le-foll',MM:'geste-maxime-michot',YP:'geste-yann-mathieu',FF:'geste-franck-fromont'};
+const m=([i,n,r])=>`<div><div class="por">${PF[i]?`<img src="img/${PF[i]}.jpg" alt="${n}">`:`<span aria-hidden="true">${i}</span>`}</div><h3>${n}</h3>${r?`<p>${r}</p>`:''}</div>`;
+$('bureau').innerHTML=[['CC','Christopher Cottone','Président'],['JD','Jérémy Denys','Trésorier'],['YP','Yann Mathieu Pouplot','Secrétaire']].map(m).join('');
+$('admins').innerHTML=[['QD','Quentin Delannoy'],['AG','Antoine Geoffroy-Chaput'],['FF','Franck Fromont'],['MM','Maxime Michot'],['BS','Bastien Sache'],['BF','Bruno Le Foll'],['PH','Pascal Henault'],['DS','Damien Simonklein'],['NM','Nicolas Marie'],['JR','Jiven Ramdini']].map(m).join('');
+
+const P=[['double-menton','Double Menton & Saucisson','Bistro-bar à la française de la Plaza Saint-Hubert, avec pétanque intérieure, baby-foot et planches de charcuterie.','https://doublementonetsaucisson.ca/'],['rosemont','Distillerie Rosemont','Distillerie établie dans Rosemont, qui produit rhums, gins, vodka, whisky et pastis de Montréal.','https://distilleriedemontreal.com/fr/'],['letreiz','Le Treiz Pétanque','Boutique québécoise spécialisée en pétanque : boules, accessoires, vêtements, location et événements.','https://letreiz.com/'],['christian-valy','Christian & Valy','Ils régalent nos joueurs à chaque tournoi.',''],['marius-fanny','Marius & Fanny','Pâtisserie provençale fondée en 2002 : gâteaux, viennoiseries, chocolats et traiteur, à Montréal et à Laval.','https://www.mariusetfanny.com/'],['poulet-rouge','Poulet Rouge Saint-Denis','Restaurant de poulet grillé, servi en bol, en salade ou en poutine, sur la rue Saint-Denis.','https://locations.poulet-rouge.ca/fr/st-denis/'],['maison-roti','La Maison du Rôti','Boucherie familiale du Plateau depuis 1969 : viandes, charcuteries maison, fromages et plats cuisinés.','https://maisonduroti.com/']];
+$('part').innerHTML=P.map(([f,n,d,u])=>{const x=`<img src="img/logo-${f}.jpg" alt=""><h3>${n}</h3><p>${d}</p>`;return u?`<a href="${u}" target="_blank" rel="noopener">${x}</a>`:`<div>${x}</div>`}).join('');
+const lg=c=>P.map(([f,n])=>`<a href="#partenaires"${c?' aria-hidden="true" tabindex="-1"':''}><img src="img/logo-${f}.jpg" alt="${c?'':n}"></a>`).join('');
+$('logos').firstChild.innerHTML=lg()+lg(1)+lg(1)+lg(1);
+
+const G={2026:['Photos : Benjamin J. Médam, jour 2.',[['ph-tir','Joueur en plein lancer','a'],['gal-cercle','Joueur accroupi dans le cercle','h'],['gal-mesure','Mesure entre deux boules',''],['ph-g1','Joueur concentré avant de pointer',''],['ph-large','Partie en cours devant le public','l'],['gal-duo','Deux joueurs discutent devant le chalet',''],['gal-public','Le public suit la partie dans les gradins','']]],
+2025:['Photos : Le Treiz Pétanque.',[['ph25-a1','Pointeur accroupi avec le T-shirt du club','a'],['ph25-a2','Arbitre au bord du terrain','h g'],['ph25-a8','Vue des terrains remplis',''],['ph25-a4','Deux joueurs du club se félicitent',''],['ph25-a5','Partie devant le chalet du parc','l'],['ph25-a6','Joueur accroupi devant le public',''],['ph25-a7','Joueurs avec le T-shirt du club','']]]};
+const bt=([f,t,c])=>`<button class="${c}" aria-label="Agrandir : ${t}"><img src="img/${f}.jpg" alt="${t}"></button>`;
+$('editions').innerHTML=[[2026,'2e édition, 25 et 26 juillet','GMfLXjCRL8I'],[2025,'1re édition, 26 et 27 juillet','HT4MIeFxyKo']].map(([a,e,v])=>{const x=R[a];return `<article class="b ed"><header><div><h2>${a}</h2><p>${e}</p></div><div class="chif">${x.c.slice(0,2).map(c=>`<div><b>${c[0]}</b><span>${c[1]}</span></div>`).join('')}</div></header>
+<div class="duo"><a class="film2" href="https://www.youtube.com/watch?v=${v}" target="_blank" rel="noopener" aria-label="Regarder la vidéo ${a} sur YouTube"><img src="img/video-${a}.jpg" alt=""><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 2.5v19L21 12z"/></svg></i><span>Regarder la vidéo ${a}</span></a><div><img src="img/${x.img[0]}" alt="${x.img[1]}"></div></div>
+<div class="podium">${x.t.map(([l,g,f,...q])=>`<article><h3>Tournoi ${l}</h3><span>Vainqueurs</span><strong>${g[1]}</strong><span>Finalistes</span>${f[1]}${q.length?`<details><summary>Voir la suite</summary><ul>${q.map(y=>`<li><span>${y[0]}</span>${y[1]}</li>`).join('')}</ul></details>`:''}</article>`).join('')}</div>
+<div class="galerie">${G[a][1].map(bt).join('')}</div><p class="cred">${G[a][0]}</p></article>`}).join('');
+$('editions').onclick=e=>{const b=e.target.closest('.galerie button');if(!b)return;const v=b.firstChild,g=$('loupe').firstChild;g.src=v.src;g.alt=v.alt;$('loupe').showModal()};$('loupe').onclick=()=>$('loupe').close();
+
+// Onglets
+const pages=[...document.querySelectorAll('[data-page]')];
+const va=()=>{const h=location.hash.slice(1),id=pages.some(s=>s.dataset.page===h)?h:'accueil';pages.forEach(s=>s.hidden=s.dataset.page!==id);
+document.querySelectorAll('#nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('logos').hidden=id==='partenaires';scrollTo(0,0)};
+const colle=()=>document.body.classList.toggle('colle',scrollY>90);addEventListener('scroll',colle,{passive:true});colle();
+addEventListener('hashchange',()=>document.startViewTransition&&!calme?document.startViewTransition(va):va());va();
+
+// Vidéo
+const f=$('film'),b=$('pause');
+const et=()=>{b.innerHTML=f.paused?'<svg viewBox="0 0 18 18" fill="currentColor"><path d="M4 2l12 7-12 7z"/></svg>':'<svg viewBox="0 0 18 18" fill="currentColor"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg>';b.setAttribute('aria-label',f.paused?'Lire la vidéo':'Mettre la vidéo en pause')};
+f.onplay=f.onpause=et;b.onclick=()=>f.paused?f.play().catch(et):f.pause();if(calme){f.removeAttribute('autoplay');f.pause()}et();
+
+// Cartes de membre qui suivent le pointeur
+if(!calme)document.querySelectorAll('.plastique').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)/r.width*2-1);c.style.setProperty('--y',(e.clientY-r.top)/r.height*2-1)};c.onpointerleave=()=>{c.style.setProperty('--x',0);c.style.setProperty('--y',0)}});
 
-<section class="section why-section">
-  <div class="container">
-    <div class="why-grid">
-      <div>
-        <span class="section-tag">Notre identité</span>
-        <h2 class="section-title">PLUS QU'UN CLUB,<br>UNE INSTITUTION</h2>
-        <p class="section-sub">Depuis 70 ans, nous faisons vivre la pétanque au cœur de Montréal. Un terrain, une passion, une famille qui grandit chaque saison.</p>
-        <div class="why-cards">
-          <div class="why-card"><div class="why-icon">🎯</div><h3>Compétition</h3><p>Tournois réguliers et ligue d'été pour tous les niveaux.</p></div>
-          <div class="why-card"><div class="why-icon">🤝</div><h3>Communauté</h3><p>Une famille de passionnés qui grandit chaque saison.</p></div>
-          <a href="https://share.google/CQY5hLrCfmBo6cGQA" target="_blank" style="text-decoration:none;color:inherit;"><div class="why-card"><div class="why-icon">📍</div><h3>Emplacement</h3><p>En plein cœur du Parc La Fontaine, icône de Montréal.</p></div></a>
-          <div class="why-card"><div class="why-icon">🏆</div><h3>Excellence</h3><p>Premier club au Canada, référence nationale depuis 1956.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section services-section">
-  <div class="container">
-    <div class="services-header">
-      <div><span class="section-tag">Ce qu'on offre</span><h2 class="section-title">REJOINS L'ACTION</h2></div>
-      <a href="services.html" style="color:var(--bleu-accent);text-decoration:none;font-size:0.85rem;font-weight:500;">Tous les services →</a>
-    </div>
-    <div class="services-grid">
-      <a href="https://www.messenger.com/t/413246218737986/" target="_blank" rel="noopener" class="service-card featured" style="grid-column: span 2; display: flex; flex-direction: row; align-items: center; gap: 2rem; text-decoration: none;">
-        <div style="flex: 1; min-width: 0;">
-          <div class="featured-badge" style="background: var(--bleu-accent);">Bénévolat</div>
-          <div class="service-num" style="position:absolute;top:0;right:1rem;font-family:'Bebas Neue',sans-serif;font-size:4.5rem;color:rgba(255,255,255,0.05);line-height:1;">01</div>
-          <div class="service-icon" style="margin-top:0.75rem;">🙌</div>
-          <h3 style="font-size:1.15rem;">Rejoignez l'aventure !</h3>
-          <p>Que ce soit pour piloter l'association au comité, prêter main-forte matin et soir ou mettre l'ambiance au bar : devenez bénévole !</p>
-        </div>
-        <div style="flex-shrink:0;">
-          <span style="display:inline-flex;align-items:center;gap:8px;background:var(--bleu-accent);color:#fff;font-size:0.85rem;font-weight:600;padding:0.75rem 1.5rem;border-radius:6px;white-space:nowrap;letter-spacing:0.03em;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.921 1.454 5.53 3.728 7.256V22l3.405-1.869c.909.252 1.871.389 2.867.389 5.523 0 10-4.145 10-9.277C22 6.145 17.523 2 12 2zm1.044 12.49l-2.548-2.714-4.973 2.714 5.469-5.804 2.61 2.714 4.911-2.714-5.469 5.804z"/></svg>
-            Écris-nous ici
-          </span>
-        </div>
-      </a>
-      <a href="services.html" class="service-card featured">
-        <div class="featured-badge">Populaire</div><div class="service-num">02</div>
-        <div class="service-icon">🎉</div><h3>Événements corporatifs</h3>
-        <p>Team building original pour 16 personnes et plus. Matériel, animation et terrains inclus.</p>
-      </a>
-      <a href="services.html" class="service-card">
-        <div class="service-num">03</div><div class="service-icon">🎱</div>
-        <h3>Location d'équipement</h3>
-        <p>Boules de qualité disponibles à la location. Minimum 10 personnes. Parfait pour les sorties en groupe.</p>
-      </a>
-      
-    </div>
-  </div>
-</section>
-
-<section class="cta-section">
-  <div class="cta-dots"></div>
-  <div class="cta-inner">
-    <span class="cta-tag">Saison 2027</span>
-    <h2 class="cta-title">PRÊT À JOUER ?</h2>
-    <p class="cta-sub">Les terrains du Parc La Fontaine t'attendent.<br>Rejoins le plus ancien club de pétanque en Amérique du Nord.</p>
-    <div class="cta-btns">
-      <a href="membre.html" class="btn-primary">Obtenir ma carte de membre</a>
-      <a href="calendrier.html" class="btn-ghost">Voir le calendrier →</a>
-    </div>
-  </div>
-</section>
-
-</div>
-
-<div id="page-calendrier" class="page-section" style="display:none;">
-<div style="background:var(--marine);padding:8rem 1.5rem 4rem;display:flex;justify-content:center;">
-  <img src="images/calendrier_2027.png" alt="Calendrier 2027 des tournois de La Boule du Parc La Fontaine" style="width:100%;max-width:650px;height:auto;display:block;border-radius:12px;">
-</div>
-</div>
-
-<div id="page-membre" class="page-section" style="display:none;">
-<!-- NAV -->
-
-
-<!-- HERO -->
-<div class="page-hero">
-  <div class="hero-dots"></div>
-  <div class="page-hero-inner">
-    <div>
-      <span class="page-hero-tag">Saison 2027</span>
-      <h1 class="page-hero-title">CARTE DE MEMBRE 2027</h1>
-    </div>
-    <img src="images/image_11.png" alt="Logo" class="page-hero-logo">
-  </div>
-</div>
-
-<!-- MAIN -->
-<div class="main">
-
-  <!-- NOTE -->
-  <div class="note-supplement">
-    <strong>* Supplément non-membre :</strong> un montant de <strong>10$</strong> s'ajoute pour les non-membres sur les tournois concernés (marqués d'un *).
-  </div>
-
-  <!-- CARTES -->
-  <div class="cartes-grid">
-
-    <!-- 20$ -->
-    <div class="carte carte-light">
-      <div class="carte-bg-num">20</div>
-      <div class="carte-label">Adhésion simple</div>
-      <div class="carte-price"><sup>$</sup>20</div>
-      <div class="carte-divider"></div>
-      <ul class="carte-avantages">
-        <li><span class="check">✓</span><span><strong>Soutenir directement le club</strong></span></li>
-        <li><span class="check">✓</span><span><strong>5$ de rabais</strong> sur les tournois concernés</span></li>
-        <li><span class="check">✓</span><span><strong>Repas de fin d'année</strong> offert</span></li>
-      </ul>
-      <div class="carte-actions">
-        <a href="https://checkout.square.site/merchant/ML1SJ9NJPDX69/checkout/MG4K5J7EKIJ4SE42NQQSVQEG"
-           target="_blank" class="btn-acheter">Acheter en ligne</a>
-        <div class="btn-place">ou en vente sur place</div>
-      </div>
-    </div>
-
-    <!-- 40$ -->
-    <div class="carte carte-dark">
-      <div class="carte-bg-num">40</div>
-      <div class="carte-label">Adhésion + T-shirt</div>
-      <div class="carte-price"><sup>$</sup>40</div>
-      <div class="carte-divider"></div>
-      <ul class="carte-avantages">
-        <li><span class="check">✓</span><span><strong>Soutenir directement le club</strong></span></li>
-        <li><span class="check">✓</span><span><strong>5$ de rabais</strong> sur les tournois concernés</span></li>
-        <li><span class="check">✓</span><span><strong>Repas de fin d'année</strong> offert</span></li>
-        <li><span class="check">✓</span><span><strong>5$ de rabais sur le T-shirt</strong> <span style="font-size:0.82rem;opacity:0.6;">(valeur seule 25$)</span></span></li>
-      </ul>
-      <div class="carte-actions">
-        <a href="https://checkout.square.site/merchant/ML1SJ9NJPDX69/checkout/KLD5WQUV2BPS2AI4OE2WKU2G"
-           target="_blank" class="btn-acheter">Acheter en ligne</a>
-        <div class="btn-place">ou en vente sur place</div>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- INFO -->
-  <div class="info-box">
-    <p>Pour toute question : <a href="https://www.messenger.com/t/413246218737986/?messaging_source=source%3Apages%3Amessage_shortlink&source_id=1441792&recurring_notification=0" target="_blank" style="color:var(--bleu-accent);text-decoration:none;font-weight:600;">contacte-nous sur Messenger</a></p>
-  </div>
-
-<div style="max-width:900px;margin:0 auto;padding:0 3rem 0;margin-bottom:0;">
-  <div style="background:var(--blanc);border-radius:14px;padding:2rem 2.5rem;border-left:4px solid var(--bleu-accent);margin-bottom:2rem;">
-    <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--marine);margin-bottom:0.75rem;">La carte de membre, un geste pour le club</h3>
-    <p style="font-size:0.95rem;color:#5A7299;line-height:1.8;">
-      La carte de membre de La Boule du Parc La Fontaine n'est <strong style="color:var(--marine);">pas obligatoire pour venir jouer</strong> — nos terrains sont ouverts à tous. 
-      Cependant, choisir d'adhérer, c'est bien plus qu'un simple geste administratif : c'est un <strong style="color:var(--marine);">soutien direct et concret à votre club</strong>.<br><br>
-      C'est grâce aux membres que nous pouvons organiser une saison de qualité, maintenir nos terrains, financer nos tournois et faire rayonner la pétanque à Montréal depuis 1956. 
-      En devenant membre, vous contribuez à préserver cette belle tradition tout en bénéficiant d'<strong style="color:var(--marine);">avantages exclusifs</strong> sur les tournois et événements du club.<br><br>
-      <em style="color:var(--bleu-accent);">Merci de nous soutenir — ensemble, on fait vivre la pétanque ! 🎯</em>
-    </p>
-  </div>
-</div>
-
-</div>
-
-<!-- FOOTER -->
-</div>
-
-<div id="page-international" class="page-section" style="display:none;">
-<div class="page-hero">
-  <div class="hero-dots"></div>
-  <div class="page-hero-inner">
-    <div>
-      <span class="page-hero-tag">Tournoi annuel</span>
-      <h1 class="page-hero-title">INTERNATIONAL DE MONTRÉAL</h1>
-      <p class="page-hero-sub">Le grand rendez-vous de la pétanque canadienne</p>
-    </div>
-    <img src="images/image_14.png" alt="Logo" class="page-hero-logo">
-  </div>
-</div>
-
-<div class="intl-wrap">
-
-  <!-- 3EME EDITION ANNONCE -->
-  <div class="intl-panel" style="margin-bottom:2rem;border:1px solid rgba(59,125,216,0.45);">
-    <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.5rem;">Prochaine édition</div>
-    <div style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--blanc);margin-bottom:1.25rem;letter-spacing:0.03em;">3ème International de Montréal — 2027</div>
-    <div class="intl-statrow">
-      <div style="text-align:center;">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">31 juil. – 1er août</div>
-        <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Dates</div>
-      </div>
-      <div style="text-align:center;">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">8h30</div>
-        <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Début</div>
-      </div>
-      <div style="text-align:center;">
-        <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">Triplette</div>
-        <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Montée libre</div>
-      </div>
-    </div>
-    <p style="font-size:0.82rem;color:var(--gris-bleu);line-height:1.6;margin:0;">
-      Parc La Fontaine, Montréal. Les détails et les inscriptions seront annoncés prochainement.
-    </p>
-  </div>
-
-  <!-- 2EME EDITION RECAP -->
-  <div class="intl-panel" style="margin-bottom:2rem;">
-    <div style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--blanc);margin-bottom:1.25rem;letter-spacing:0.03em;">Retour sur la 2ème édition — 2026</div>
-    <div class="intl-grid">
-      <img src="images/image_15.jpg" alt="2ème International 2026" style="width:100%;border-radius:8px;display:block;">
-      <div>
-        <!-- Stats + Vidéo -->
-        <div class="intl-statrow">
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">48</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Équipes</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">2</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Jours</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">8640$</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Bourses</div>
-          </div>
-          <a href="https://www.youtube.com/watch?v=GMfLXjCRL8I" target="_blank" class="intl-video">
-            <img src="https://img.youtube.com/vi/GMfLXjCRL8I/mqdefault.jpg"
-                 style="width:100%;display:block;border-radius:10px;">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);border-radius:10px;transition:background 0.2s;"
-                 onmouseover="this.style.background='rgba(0,0,0,0.5)'"
-                 onmouseout="this.style.background='rgba(0,0,0,0.35)'">
-              <div style="width:48px;height:48px;background:#FF0000;border-radius:50%;display:flex;align-items:center;justify-content:center;">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-            </div>
-          </a>
-        </div>
-        <p style="font-size:0.82rem;color:var(--gris-bleu);line-height:1.6;margin-bottom:1rem;">
-          48 équipes au rendez-vous pour cette 2ème édition. Totalité des inscriptions remise en bourses — 8 640$ redistribués.
-        </p>
-        <!-- Résultats -->
-        <div class="intl-results">
-
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.85rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.5rem;">TOURNOI A</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.85);line-height:1.7;">🥇 Yanick Laulhé — Redouane Hammouchane — Sébastien Gasc<br>🥈 Patrick Messonnier — Cedric Lefoll — Jordan Clodic</div>
-            <div style="font-size:0.62rem;color:rgba(255,255,255,0.5);line-height:1.65;margin-top:0.6rem;">
-              <span style="color:rgba(255,255,255,0.6);font-weight:600;">Demi-finalistes</span><br>
-              Yann-Mathieu Pouplot — Thomas Pouplot — Philippe Decron<br>
-              Thierry Meyet — Taratra Rakotoninosy — Mamy Tiana<br>
-              <span style="color:rgba(255,255,255,0.6);font-weight:600;">Quarts de finale</span><br>
-              Yassine Nouis — François Dube — Jery Tantely<br>
-              Damien Hureau — Christophe Hureau — Younes Kabbaj<br>
-              Lionel Albert — Rija Ramampiandra — Jimmy Ratompoary<br>
-              Tiana Robel — Nariliva Rasoanaivo — Ny Tiavina Razafimahay
-            </div>
-          </div>
-
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.85rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.5rem;">TOURNOI B</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.85);line-height:1.7;">🥇 Celine Lebossé — Oceanne Bodenghiem — Amelie Romuald<br>🥈 Jean Calamia — Jean-Philippe Mouly — Alain Philouze</div>
-            <div style="font-size:0.62rem;color:rgba(255,255,255,0.5);line-height:1.65;margin-top:0.6rem;">
-              <span style="color:rgba(255,255,255,0.6);font-weight:600;">Demi-finalistes</span><br>
-              Pascal Hénault — Yves Chenette — Dominique Coté<br>
-              Jean-Louis Meunier — Tony Bendi — Antoine Galindo
-            </div>
-          </div>
-
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.85rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.5rem;">TOURNOI C</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.85);line-height:1.7;">🥇 Francis Dalard — Remi Vergez — Fedi Hassine<br>🥈 Antoine Mouillot — Thomas Lenglart — Sidi Mohammed Bah</div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 1ERE EDITION COMPACT -->
-  <div class="intl-panel">
-    <div style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--blanc);margin-bottom:1.25rem;letter-spacing:0.03em;">Retour sur la 1ère édition — 2025</div>
-    <div class="intl-grid">
-      <img src="images/image_16.png" alt="1er International 2025" style="width:100%;border-radius:8px;display:block;">
-      <div>
-        <div class="intl-statrow">
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">58</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Équipes</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">2</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Jours</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--blanc);line-height:1;">5800$</div>
-            <div style="font-size:0.65rem;color:var(--gris-bleu);text-transform:uppercase;letter-spacing:0.08em;">Bourses</div>
-          </div>
-          <a href="https://www.youtube.com/watch?v=HT4MIeFxyKo" target="_blank" class="intl-video">
-            <img src="https://img.youtube.com/vi/HT4MIeFxyKo/mqdefault.jpg" 
-                 style="width:100%;display:block;border-radius:10px;">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.35);border-radius:10px;transition:background 0.2s;"
-                 onmouseover="this.style.background='rgba(0,0,0,0.5)'"
-                 onmouseout="this.style.background='rgba(0,0,0,0.35)'">
-              <div style="width:48px;height:48px;background:#FF0000;border-radius:50%;display:flex;align-items:center;justify-content:center;">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-            </div>
-          </a>
-        </div>
-        <p style="font-size:0.82rem;color:var(--gris-bleu);line-height:1.6;margin-bottom:1rem;">
-          58 équipes venues de Québec, Longueuil, Dallas, Los Angeles, Las Vegas, Paris, Ottawa, Toronto et plus. Totalité des inscriptions remise en bourses — 5 800$ redistribués.
-        </p>
-        <div class="intl-results">
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.75rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.4rem;">TOURNOI A</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.75);line-height:1.7;">🥇 Hammouchane — Laulhé<br>🥈 Meyet — Rakotoninosy</div>
-          </div>
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.75rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.4rem;">TOURNOI B</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.75);line-height:1.7;">🥇 Rakotosalama — Randrianarisoa<br>🥈 Ramampiandra — Razafimanatsoa</div>
-          </div>
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.75rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.4rem;">TOURNOI C</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.75);line-height:1.7;">🥇 Lemelin — Aubin<br>🥈 Demirgil — Brayan</div>
-          </div>
-          <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:0.75rem;">
-            <div style="font-size:0.68rem;font-weight:700;color:var(--bleu-accent);margin-bottom:0.4rem;">TOURNOI D</div>
-            <div style="font-size:0.72rem;color:rgba(255,255,255,0.75);line-height:1.7;">🥇 Trudel — Boumazoued<br>🥈 X. Tanthavong — G. Tanthavong</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div>
-
-</div>
-
-<div id="page-services" class="page-section" style="display:none;">
-<div class="page-hero">
-  <div class="hero-dots"></div>
-  <div class="page-hero-inner">
-    <div>
-      <span class="page-hero-tag">Ce qu'on offre</span>
-      <h1 class="page-hero-title">NOS SERVICES</h1>
-      <p class="page-hero-sub">Événements corporatifs, location d'équipement<br>et bien plus au Parc La Fontaine</p>
-    </div>
-    <img src="images/image_17.png" alt="Logo" class="page-hero-logo">
-  </div>
-</div>
-
-<div class="main">
-
-
-  <!-- NOTICE -->
-  <div style="background:#FFF8F0;border:2px solid #E8A44A;border-radius:14px;padding:1.75rem 2rem;margin-bottom:3rem;display:flex;align-items:flex-start;gap:1rem;">
-    <span style="font-size:1.8rem;flex-shrink:0;">⚠️</span>
-    <div>
-      <div style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;color:#B45309;margin-bottom:0.4rem;letter-spacing:0.03em;">Disponibilité sous réserve</div>
-      <p style="font-size:0.95rem;color:#92400E;line-height:1.7;">
-        Nous nous réservons le droit de <strong>refuser une demande</strong> si aucun bénévole n'est disponible pour encadrer l'activité, ou si les <strong>dates proposées sont indisponibles</strong>. Nous vous invitons à nous contacter le plus tôt possible pour vérifier les disponibilités.
-      </p>
-    </div>
-  </div>
-
-  <div class="services-grid">
-
-    <!-- SERVICE 1 : CORPORATIF -->
-    <div class="service-card">
-      <img src="images/image_18.jpg" alt="Événements corporatifs pétanque" class="service-img">
-      <div class="service-body">
-        <span class="service-tag">Team building & événements</span>
-        <div class="service-title">ÉVÉNEMENT CORPORATIF</div>
-        <ul class="service-infos">
-          <li>🎯 <span>Activité originale qui combine <strong>détente, compétition amicale</strong> et ambiance conviviale</span></li>
-          <li>👥 <span>Minimum <strong>16 participants</strong></span></li>
-          <li>🎉 <span>Idéal pour <strong>team building</strong>, fêtes d'entreprise ou journées spéciales</span></li>
-          <li>🏆 <span><strong>Matériel et animation inclus</strong></span></li>
-        </ul>
-        <div class="service-divider"></div>
-        <a href="https://www.messenger.com/t/413246218737986/?messaging_source=source%3Apages%3Amessage_shortlink&source_id=1441792&recurring_notification=0" target="_blank" class="btn-contact">Nous contacter pour un projet</a>
-      </div>
-    </div>
-
-    <!-- SERVICE 2 : LOCATION -->
-    <div class="service-card">
-      <img src="images/image_19.jpg" alt="Location de boules de pétanque" class="service-img" style="object-position: center 40%;">
-      <div class="service-body">
-        <span class="service-tag">Location d'équipement</span>
-        <div class="service-title">LOCATION DE BOULES</div>
-        <ul class="service-infos">
-          <li>🎱 <span>Boules de <strong>qualité, prêtes à l'emploi</strong></span></li>
-          <li>👥 <span>Minimum <strong>10 personnes</strong></span></li>
-          <li>👨‍👩‍👧‍👦 <span>Parfait pour les sorties entre <strong>amis, en famille ou entre collègues</strong></span></li>
-          <li>📍 <span>Sur place au <strong>Parc La Fontaine</strong></span></li>
-        </ul>
-        <div class="service-divider"></div>
-        <a href="https://www.messenger.com/t/413246218737986/?messaging_source=source%3Apages%3Amessage_shortlink&source_id=1441792&recurring_notification=0" target="_blank" class="btn-contact">Réserver / Nous contacter</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- CTA -->
-  <div class="cta-bottom">
-    <div class="cta-bottom-inner">
-      <h2>UNE QUESTION ? UN PROJET ?</h2>
-      <p>Contacte-nous directement sur Messenger — on te répond rapidement<br>pour organiser ton activité sur mesure.</p>
-      <a href="https://www.messenger.com/t/413246218737986/?messaging_source=source%3Apages%3Amessage_shortlink&source_id=1441792&recurring_notification=0" target="_blank"
-         style="display:inline-block;background:var(--bleu-accent);color:#fff;text-decoration:none;padding:0.9rem 2.5rem;border-radius:8px;font-weight:700;font-size:0.9rem;letter-spacing:0.05em;text-transform:uppercase;transition:transform 0.15s;">
-        Nous écrire sur Messenger
-      </a>
-    </div>
-  </div>
-
-</div>
-</div>
-
-<div id="page-comite" class="page-section" style="display:none;">
-<div class="page-hero">
-  <div class="hero-dots"></div>
-  <div class="page-hero-inner">
-    <div>
-      <span class="page-hero-tag">Saison 2027</span>
-      <h1 class="page-hero-title">COMITÉ DE DIRECTION</h1>
-      <p class="page-hero-sub">L'équipe de bénévoles qui fait vivre le club</p>
-    </div>
-    <img src="images/image_20.png" alt="Logo" class="page-hero-logo">
-  </div>
-</div>
-
-<div class="main">
-
-  <div class="membres-grid">
-    
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">CC</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Président</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Christopher Cottone</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">JD</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Trésorier</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Jérémy Denys</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">YP</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Secrétaire</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Yann Mathieu Pouplot</div>
-    </div>
-
-
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">QD</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Quentin Delannoy</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">AG</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Antoine Geoffroy-Chaput</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">FF</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Franck Fromont</div>
-    </div>
-
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">MM</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Maxime Michot</div>
-    </div>
-
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">BS</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Bastien Sache</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">BF</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Bruno Le Foll</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">PH</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Pascal Henault</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">DS</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Damien Simonklein</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">NM</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Nicolas Marie</div>
-    </div>
-
-    <div style="background:var(--blanc);border:1px solid var(--blanc-pale);border-radius:14px;padding:1.75rem;text-align:center;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 12px 32px rgba(13,31,60,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
-      <div style="width:52px;height:52px;border-radius:50%;background:var(--marine);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.1rem;color:var(--bleu-accent);margin:0 auto 1rem;border:2px solid rgba(59,125,216,0.2);">JR</div>
-      <div style="font-size:0.65rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--bleu-accent);margin-bottom:0.4rem;">Administrateur</div>
-      <div style="font-size:0.95rem;font-weight:600;color:var(--marine);line-height:1.3;">Jiven Ramdini</div>
-    </div>
-
-  </div>
-
-  <div class="merci-box">
-    <p>"Un immense merci à tous ces bénévoles dévoués qui travaillent sans relâche pour faire de La Boule du Parc La Fontaine le club que nous aimons."</p>
-  </div>
-
-</div>
-</div>
-
-<div id="page-partenaires" class="page-section" style="display:none;">
-<div class="page-hero">
-  <div class="hero-dots"></div>
-  <div class="page-hero-inner">
-    <div>
-      <span class="page-hero-tag">Ils nous soutiennent</span>
-      <h1 class="page-hero-title">NOS PARTENAIRES</h1>
-      <p class="page-hero-sub">Merci à ceux qui rendent tout ça possible</p>
-    </div>
-    <img src="images/image_21.png" alt="Logo" class="page-hero-logo">
-  </div>
-</div>
-
-<div class="main">
-
-  <p class="intro">
-    La Boule du Parc La Fontaine ne serait pas ce qu'elle est sans le soutien de ses <strong>partenaires</strong>. Entreprises locales, clubs amis, artisans passionnés — merci pour votre confiance et votre générosité.
-  </p>
-
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:3rem;">
-    <div onclick="window.open('https://doublementonetsaucisson.ca/','_blank')" style="cursor:pointer;" onmouseover="if('https://doublementonetsaucisson.ca/')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_22.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Double Menton &amp; Saucisson</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Apéros, planches et bonne humeur — le partenaire parfait pour jouer et se régaler.</div>
-      </div>
-    </div>
-<div onclick="window.open('https://distilleriedemontreal.com/fr/','_blank')" style="cursor:pointer;" onmouseover="if('https://distilleriedemontreal.com/fr/')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_23.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Distillerie Rosemont</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Distillerie artisanale montréalaise — spiritueux de caractère, fait avec passion.</div>
-      </div>
-    </div>
-<div onclick="window.open('https://letreiz.com/','_blank')" style="cursor:pointer;" onmouseover="if('https://letreiz.com/')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_24.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Le Treiz Pétanque</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Spécialiste en matériel de pétanque — boules, cochonnets et équipements de qualité.</div>
-      </div>
-    </div>
-<div style="cursor:default;" onmouseover="if('None')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_25.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Christian &amp; Valy</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Un grand merci à Christian et Valy, qui régalent nos joueurs lors de chaque tournoi au parc La Fontaine.</div>
-      </div>
-    </div>
-<div onclick="window.open('https://www.mariusetfanny.com/','_blank')" style="cursor:pointer;" onmouseover="if('https://www.mariusetfanny.com/')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_26.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Marius &amp; Fanny</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Pâtisserie provençale à Montréal — douceurs du sud pour sucrer nos tournois.</div>
-      </div>
-    </div>
-<div onclick="window.open('https://locations.poulet-rouge.ca/fr/st-denis/','_blank')" style="cursor:pointer;" onmouseover="if('https://locations.poulet-rouge.ca/fr/st-denis/')this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#f0f0f0;">
-        <img src="images/image_28.jpg" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">Poulet Rouge Saint-Denis</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Poulet rôti de qualité — le partenaire parfait pour se régaler après une partie.</div>
-      </div>
-    </div>
-<div onclick="window.open('https://maisonduroti.com/','_blank')" style="cursor:pointer;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''" style="background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(13,31,60,0.08);transition:transform 0.2s;">
-      <div style="height:160px;overflow:hidden;background:#3a7a52;display:flex;align-items:center;justify-content:center;">
-        <img src="images/Sponsors_1.png" style="width:100%;height:100%;object-fit:cover;display:block;">
-      </div>
-      <div style="padding:1.25rem;">
-        <div style="font-size:0.92rem;font-weight:600;color:#0D1F3C;margin-bottom:0.3rem;">La Maison du Rôti</div>
-        <div style="font-size:0.8rem;color:#5A7299;line-height:1.5;">Boucherie fine du Plateau Mont-Royal depuis 1969 — viandes de qualité, charcuteries artisanales et mets cuisinés.</div>
-      </div>
-    </div>
-  </div>
-      </div></a>
-    </div>
-    </div>
-  </a>
-
-  
-  
-
-    
-    </div>
-    
-    </div>
-  </div>
-  </div>
-
-  <div class="devenir-partenaire">
-    <h2>DEVENIR PARTENAIRE ?</h2>
-    <p>Tu souhaites soutenir le premier club de pétanque au Canada et te faire connaître auprès de notre communauté ? Contacte-nous !</p>
-    <a href="https://www.messenger.com/t/413246218737986/?messaging_source=source%3Apages%3Amessage_shortlink&source_id=1441792&recurring_notification=0" target="_blank" class="btn-contact">Nous contacter</a>
-  </div>
-
-</div>
-</div>
-
-<div style="background:#080F1E;padding:2rem 3rem;border-top:1px solid rgba(255,255,255,0.06);text-align:center;">
-  <div style="margin-bottom:1.25rem;">
-    <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#8FA3BF;margin-bottom:0.85rem;">Partenaires</div>
-    <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 2rem;">
-      <a href="https://doublementonetsaucisson.ca/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">Double Menton &amp; Saucisson</a>
-      <a href="https://distilleriedemontreal.com/fr/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">Distillerie Rosemont</a>
-      <a href="https://letreiz.com/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">Le Treiz</a>
-      
-      <a href="https://locations.poulet-rouge.ca/fr/st-denis/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">Poulet Rouge Saint-Denis</a>
-      <a href="https://www.mariusetfanny.com/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">Marius &amp; Fanny</a>
-      <span style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Christian &amp; Valy</span>
-      <a href="https://maisonduroti.com/" target="_blank" style="font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);text-decoration:none;">La Maison du Rôti</a>
-    </div>
-  </div>
-  <div style="height:1px;background:rgba(255,255,255,0.07);margin-bottom:1.25rem;"></div>
-  <p style="font-size:0.75rem;color:rgba(255,255,255,0.25);">© 2026 La Boule du Parc La Fontaine · 3819 Calixa-Lavallée, Montréal</p>
-</div>
-
-<script>
-// Affiche réellement la section (sans toucher à l'URL)
-function renderPage(id) {
-  var sections = document.getElementsByClassName('page-section');
-  for (var i = 0; i < sections.length; i++) { sections[i].style.display = 'none'; }
-  var tabs = document.getElementsByClassName('nav-tab');
-  for (var i = 0; i < tabs.length; i++) { tabs[i].classList.remove('active'); }
-  var page = document.getElementById('page-' + id);
-  if (page) {
-    page.style.display = 'block';
-    window.scrollTo(0, 0);
-    document.body.scrollTop = 0;
-    document.documentElement.scrollTop = 0;
-  }
-  var tab = document.getElementById('tab-' + id);
-  if (tab) { tab.classList.add('active'); }
 }
-// Déduit l'onglet à afficher à partir de l'URL (#...)
-function idFromHash() {
-  var h = (location.hash || '').replace(/^#/, '');
-  return (h && document.getElementById('page-' + h)) ? h : 'index';
-}
-// Change d'onglet en mettant à jour l'URL (l'accueil garde une URL propre)
-function showPage(id) {
-  var newHash = (id === 'index') ? '' : ('#' + id);
-  if ((location.hash || '') === newHash) {
-    renderPage(id); // pas de changement d'URL → on affiche directement
-  } else {
-    location.hash = newHash; // déclenche 'hashchange' → renderPage
-  }
-}
-// Bouton précédent / suivant du navigateur + lien partagé
-window.addEventListener('hashchange', function() { renderPage(idFromHash()); });
-window.onload = function() {
-  var tabs = document.getElementsByClassName('nav-tab');
-  for (var i = 0; i < tabs.length; i++) {
-    (function(tab) {
-      tab.onclick = function(e) {
-        e.preventDefault(); e.stopPropagation();
-        showPage(tab.id.replace('tab-', ''));
-        return false;
-      };
-    })(tabs[i]);
-  }
-  document.getElementById('logo-home').onclick = function() { showPage('index'); };
-  document.body.addEventListener('click', function(e) {
-    var a = e.target.closest ? e.target.closest('a[href]') : null;
-    if (!a || a.getAttribute('target') === '_blank') return;
-    var href = a.getAttribute('href');
-    if (href && href.endsWith('.html')) {
-      e.preventDefault();
-      showPage(href.replace('.html', ''));
-    }
-  });
-  renderPage(idFromHash()); // au chargement : affiche l'onglet indiqué par l'URL
-};
-</script>
-
-<!-- GLOBAL MODALS -->
-<div id="modal-70ans" onclick="this.style.display='none'"
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_30.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-<div id="modal-ernest" onclick="this.style.display='none'"
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_31.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-<div id="modal-mada" onclick="this.style.display='none'"
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_32.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-<div id="modal-intl-cal" onclick="this.style.display='none'"
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_33.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-<div id="modal-rosemont" onclick="this.style.display='none'"
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_34.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-</div>
-<div id="modal-jr" onclick="this.style.display='none'" 
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_35.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-
-<div id="modal-melimelo" onclick="this.style.display='none'" 
-  style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:99999;align-items:center;justify-content:center;cursor:pointer;">
-  <img src="images/image_36.jpg" style="max-width:90vw;max-height:90vh;border-radius:12px;object-fit:contain;box-shadow:0 0 60px rgba(0,0,0,0.5);">
-  <div style="position:absolute;top:1rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;">✕</div>
-</div>
-
-
-
-
-<script src="script.js"></script>
-</body>
-</html>
+/* Flèches de l'encart des joueurs : visibles seulement s'il reste des cartes de ce côté */
+{const u=document.querySelector('.rang ul'),g=document.querySelector('.defil.g'),d=document.querySelector('.defil.d'),maj=()=>{g.hidden=u.scrollLeft<8;d.hidden=u.scrollLeft+u.clientWidth>u.scrollWidth-8},va=n=>u.scrollBy({left:n*u.clientWidth*.7,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+g.onclick=()=>va(-1);d.onclick=()=>va(1);u.addEventListener('scroll',maj,{passive:true});new ResizeObserver(maj).observe(u);maj()}
+</script></body></html>
